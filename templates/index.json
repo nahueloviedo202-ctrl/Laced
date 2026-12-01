@@ -1915,7 +1915,7 @@
           "type": "result-stat",
           "settings": {
             "percentage": 96,
-            "text": "<p>More than 240 loyal customers have already discovered Sotelle and never looked back. Each pair is a unique addition to their collection.</p>"
+            "text": "<p>More than 240 loyal customers have already discovered Laced and never looked back. Each pair is a unique addition to their collection.</p>"
           },
           "blocks": {}
         },
@@ -1940,7 +1940,7 @@
         "heading_font_size_desktop": 40,
         "heading_font_size_mobile": 32,
         "heading_alignment": "center",
-        "subheading": "<p>Explore our collection of elegant and versatile shoes. From timeless staples to seasonal favorites, find the inspiration you need to step out with confidence, with quality materials and thoughtful design.</p>",
+        "subheading": "<p>Explore the Laced collection of elegant and versatile shoes. From timeless staples to seasonal favorites, find the inspiration you need to step out with confidence, with quality materials and thoughtful design.</p>",
         "subheading_font_size_desktop": 16,
         "subheading_font_size_mobile": 15,
         "stat_text_font_size_desktop": 15,
