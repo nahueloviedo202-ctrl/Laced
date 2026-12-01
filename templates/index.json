@@ -655,7 +655,7 @@
               "type": "text",
               "name": "t:names.text",
               "settings": {
-                "text": "<p>Discover our curated collection of shoes and everyday essentials made with quality materials and thoughtful design.</p>",
+                "text": "<p>Discover the Laced collection of shoes and sneakers, made with quality materials and thoughtful design.</p>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -711,6 +711,7 @@
       "name": "t:names.hero",
       "settings": {
         "media_type_1": "image",
+        "image_1": "shopify://shop_images/Gemini_Generated_Image_wemet6wemet6weme.webp",
         "media_type_2": "image",
         "stack_media_on_mobile": false,
         "custom_mobile_media": false,
@@ -1175,7 +1176,7 @@
                   "type": "text",
                   "name": "t:names.text",
                   "settings": {
-                    "text": "<p>We're here to help! Our dedicated support team is ready to answer your questions and ensure you have the best shopping experience possible.</p>",
+                    "text": "<p>We're here to help! Our team is ready to answer your questions, from finding your size to choosing the right pair, and make sure you have the best shopping experience possible.</p>",
                     "width": "fit-content",
                     "max_width": "normal",
                     "alignment": "left",
