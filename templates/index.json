@@ -2105,7 +2105,7 @@
                   "name": "t:names.text",
                   "settings": {
                     "text": "<p>Each product page includes a detailed size chart. If you're between sizes, we recommend sizing up for a more comfortable fit.<br/></p>",
-                    "width": "fit-content",
+                    "width": "100%",
                     "max_width": "none",
                     "alignment": "left",
                     "type_preset": "rte",
