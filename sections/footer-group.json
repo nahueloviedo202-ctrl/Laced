@@ -138,7 +138,7 @@
                   "type": "text",
                   "name": "t:names.text",
                   "settings": {
-                    "text": "<p>lacedshop.com</p>",
+                    "text": "<p>laced-shop.com</p>",
                     "width": "fit-content",
                     "max_width": "normal",
                     "alignment": "left",
@@ -238,7 +238,7 @@
                   "type": "text",
                   "name": "t:names.text",
                   "settings": {
-                    "text": "<p>ECOMHAWKINS LLC</p>",
+                    "text": "<p>BRYNEMA DIGITAL LLC</p>",
                     "width": "fit-content",
                     "max_width": "normal",
                     "alignment": "left",
@@ -540,7 +540,7 @@
                   "type": "text",
                   "name": "t:names.text",
                   "settings": {
-                    "text": "<p>4286 NISBET PL, MACON, GA,  31206-4859</p>",
+                    "text": "<p>W168N11351 Stone Way, Apt 5 ,Germantown, WI 53022 United States of America</p>",
                     "width": "fit-content",
                     "max_width": "normal",
                     "alignment": "left",
@@ -769,7 +769,7 @@
                   "type": "text",
                   "name": "t:names.text",
                   "settings": {
-                    "text": "<p>Email: info@lacedshop.com</p>",
+                    "text": "<p>Email: info@laced-shop.com</p>",
                     "width": "fit-content",
                     "max_width": "normal",
                     "alignment": "left",
@@ -944,7 +944,7 @@
                 "ai_gen_block_e3eb87d_GzgXh7": {
                   "type": "ai_gen_block_e3eb87d",
                   "settings": {
-                    "menu": "",
+                    "menu": "politicies",
                     "desktop_width_percent": 100,
                     "alignment": "flex-start",
                     "mobile_alignment": "center",
@@ -981,7 +981,7 @@
                   "type": "text",
                   "name": "t:names.text",
                   "settings": {
-                    "text": "<p>© 2026 ECOMHAWKINS LLC | | All rights reserved.</p>",
+                    "text": "<p>© 2026 BRYNEMA DIGITAL LLC | | All rights reserved.</p>",
                     "width": "fit-content",
                     "max_width": "normal",
                     "alignment": "left",
