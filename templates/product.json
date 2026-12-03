@@ -253,7 +253,7 @@
                   "static": true,
                   "settings": {
                     "style_class": "button-custom",
-                    "custom_button_background": "#2a3b2e",
+                    "custom_button_background": "#A34E4E",
                     "custom_button_text": "{{ settings.color_palette.background }}",
                     "custom_button_border": "#2a3b2e"
                   },
