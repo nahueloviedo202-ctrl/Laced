@@ -154,23 +154,6 @@
                   },
                   "blocks": {}
                 },
-                "rating_stars_7wXHN7": {
-                  "type": "rating-stars",
-                  "name": "Rating stars",
-                  "settings": {
-                    "rating": 4.9,
-                    "review_count": "1300",
-                    "icon_size": 16,
-                    "star_color": "#ffcc00",
-                    "star_background_color": "#ececec",
-                    "alignment": "flex-start",
-                    "show_count": true,
-                    "count_format": "(+1300 Reviews)",
-                    "count_font_size_desktop": 14,
-                    "count_font_size_mobile": 13
-                  },
-                  "blocks": {}
-                },
                 "price_tVjtKg": {
                   "type": "price",
                   "settings": {
@@ -187,7 +170,7 @@
                     "letter_spacing": "normal",
                     "case": "none",
                     "text_color": "",
-                    "sale_price_color": "#A85C32",
+                    "sale_price_color": "#a85c32",
                     "compare_price_color": "{{ settings.color_palette.color1 }}",
                     "padding-block-start": 4,
                     "padding-block-end": 0,
@@ -199,7 +182,6 @@
               },
               "block_order": [
                 "text_xrnftG",
-                "rating_stars_7wXHN7",
                 "price_tVjtKg"
               ]
             },
@@ -271,9 +253,9 @@
                   "static": true,
                   "settings": {
                     "style_class": "button-custom",
-                    "custom_button_background": "#2A3B2E",
+                    "custom_button_background": "#2a3b2e",
                     "custom_button_text": "{{ settings.color_palette.background }}",
-                    "custom_button_border": "#2A3B2E"
+                    "custom_button_border": "#2a3b2e"
                   },
                   "blocks": {}
                 },
@@ -333,7 +315,7 @@
         "limit_details_width": false,
         "gap": 40,
         "enable_sticky_add_to_cart": true,
-        "background_color": "#F4EEE4",
+        "background_color": "#f4eee4",
         "padding-block-start": 60,
         "padding-block-end": 60
       }
