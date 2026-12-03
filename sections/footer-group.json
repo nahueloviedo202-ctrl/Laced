@@ -742,7 +742,7 @@
                   "type": "text",
                   "name": "t:names.text",
                   "settings": {
-                    "text": "<p>Phone: +1 762-600-1451</p>",
+                    "text": "<p>Phone: +1 (762) 441-7455</p>",
                     "width": "fit-content",
                     "max_width": "normal",
                     "alignment": "left",
