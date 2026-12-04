@@ -185,6 +185,14 @@
                 "price_tVjtKg"
               ]
             },
+            "custom_liquid_ajMahd": {
+              "type": "custom-liquid",
+              "name": "t:names.custom_liquid",
+              "settings": {
+                "custom_liquid": "{% assign guide = 'https://TU-URL-DE-LA-IMAGEN.png' %}\n\n<button type=\"button\" class=\"size-guide-btn\" onclick=\"document.getElementById('size-guide-modal').showModal()\">\n  Size Guide\n</button>\n\n<dialog id=\"size-guide-modal\" class=\"size-guide-modal\" onclick=\"if(event.target===this)this.close()\">\n  <button type=\"button\" class=\"size-guide-close\" onclick=\"this.closest('dialog').close()\" aria-label=\"Close\">&times;</button>\n  <img src=\"{{ guide }}\" alt=\"Size Guide\" loading=\"lazy\">\n</dialog>\n\n<style>\n  .size-guide-btn { background:none; border:none; padding:0; text-decoration:underline; cursor:pointer; font:inherit; color:inherit; }\n  .size-guide-modal { border:none; padding:0; border-radius:12px; max-width:min(560px, 92vw); max-height:90vh; overflow:auto; }\n  .size-guide-modal::backdrop { background:rgba(0,0,0,.55); }\n  .size-guide-modal img { display:block; width:100%; height:auto; }\n  .size-guide-close { position:absolute; top:8px; right:12px; background:#fff; border:none; border-radius:50%; width:36px; height:36px; font-size:24px; line-height:1; cursor:pointer; }\n</style>"
+              },
+              "blocks": {}
+            },
             "variant_picker_R3rGDr": {
               "type": "variant-picker",
               "settings": {
@@ -253,7 +261,7 @@
                   "static": true,
                   "settings": {
                     "style_class": "button-custom",
-                    "custom_button_background": "#A34E4E",
+                    "custom_button_background": "#a34e4e",
                     "custom_button_text": "{{ settings.color_palette.background }}",
                     "custom_button_border": "#2a3b2e"
                   },
@@ -299,6 +307,7 @@
           },
           "block_order": [
             "group_icgrde",
+            "custom_liquid_ajMahd",
             "variant_picker_R3rGDr",
             "buy_buttons_eYQEYi",
             "text_aEtTtq"
